@@ -12,6 +12,8 @@ Jogo de dedução multiplayer em português, com 864 cartas de cultura pop e 15 
 
 - Use **Dar um palpite** na sua vez, selecione uma carta e confirme. Se restar uma só, o botão já sugere a última carta. O servidor verifica o acerto e encerra a rodada automaticamente. A ficha de respostas pode ser expandida ou recolhida, e os controles de resposta ficam acima dela.
 
+- Fichas técnicas compactas por tema, com premiações separadas, filmes, séries e músicas conhecidas. Dados básicos e exemplos disponíveis localmente; dados complementares consultados de Wikidata e outras referências. Uma indicação ou ausência de registro nunca é tratada como vitória ou derrota.
+
 ## Código e hospedagem
 
 O `index.html` é a interface estática pronta para GitHub Pages. O arquivo `icone-secreto-codigo.zip` contém a fonte legível. Para reconstruir, extraia-o, execute `npm install`, `npm run test` e `npm run build`. Publique o `index.html` resultante.
