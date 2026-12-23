@@ -1,6 +1,6 @@
 # Ícone Secreto
 
-Jogo de dedução multiplayer em português, com 864 cartas de cultura pop e 15 temas.
+Jogo de dedução multiplayer em português, com 2.249 cartas de cultura pop e 15 temas.
 
 **Jogar:** https://fdaniellysilva88-dev.github.io/icone-secreto/
 
@@ -23,3 +23,9 @@ O multiplayer utiliza o servidor do Ícone Secreto em https://icone-secreto.ener
 As imagens são carregadas de catálogos de referência quando disponíveis, incluindo Data Dragon, VALORANT-API, Wikipédia e wikis temáticas; os direitos de cada imagem pertencem aos respectivos titulares. Uma imagem indisponível é sinalizada na carta.
 
 Não há credenciais nem dados privados de partidas neste repositório.
+
+## Catálogo ampliado
+
+2.249 cartas no total: 536 filmes, 286 séries, 283 atores e atrizes, 214 artistas internacionais, 158 de música brasileira, 61 de K-pop, 222 títulos de jogos e os demais temas originais. Os IDs das 864 cartas iniciais foram preservados. O catálogo pode ser pesquisado e filtrado por gênero; a seleção de gênero de cada tema também é aplicada pelo servidor ao sorteio da partida.
+
+O catálogo inicial está em `lib/deck.ts`; a ampliação estruturada, em `lib/catalog-expansion.ts`. Cada registro de título possui ano, gêneros, referência e pistas locais. Artistas possuem área de atuação/estilo e exemplos de obras. Para evitar mudar IDs existentes, acrescente novos registros **ao final do arquivo**, sem reordenar os anteriores. `lib/catalog-filters.ts` define os filtros válidos. Esta é uma seleção editorial, não uma base exaustiva; gêneros e obras são exemplos, e fotos/premiações complementares dependem de referências externas.
