@@ -1,10 +1,12 @@
 # Ícone Secreto
 
-Jogo de dedução multiplayer em português, com 2.249 cartas de cultura pop e 15 temas.
+Jogo de dedução solo e multiplayer em português, com 2.249 cartas de cultura pop e 15 temas.
 
 **Jogar:** https://fdaniellysilva88-dev.github.io/icone-secreto/
 
 ## Como funciona
+
+- **Solo (1 pessoa):** escolha o tema e o tamanho do tabuleiro. O sistema sorteia uma carta localmente e responde a perguntas selecionáveis com base no catálogo. Dados ausentes são sinalizados por “Não consta”. Elimine cartas, faça palpites e tente descobrir o segredo, sem sala, cadastro, limite de tempo ou conexão com o servidor de partidas. É possível começar outra rodada ao final.
 
 - **Duelo (2 pessoas):** cada pessoa recebe uma carta secreta. Ambas as cartas sempre pertencem ao tabuleiro compartilhado, e as eliminações são individuais.
 - **Grupo (3–12 pessoas):** a anfitriã guarda a carta da rodada; os demais alternam perguntas e palpites. Escolha de 1 a 5 segredos por partida, apresentados um de cada vez. Cada acerto vale um ponto; o maior placar vence. Empates são possíveis.
