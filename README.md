@@ -1,6 +1,6 @@
 # Ícone Secreto
 
-Jogo de dedução solo e multiplayer em português, com 2.249 cartas de cultura pop e 15 temas.
+Jogo de dedução solo e multiplayer em português, com 2.644 cartas de cultura pop e 15 temas.
 
 **Jogar:** https://fdaniellysilva88-dev.github.io/icone-secreto/
 
@@ -28,6 +28,12 @@ Não há credenciais nem dados privados de partidas neste repositório.
 
 ## Catálogo ampliado
 
-2.249 cartas no total: 536 filmes, 286 séries, 283 atores e atrizes, 214 artistas internacionais, 158 de música brasileira, 61 de K-pop, 222 títulos de jogos e os demais temas originais. Os IDs das 864 cartas iniciais foram preservados. O catálogo pode ser pesquisado e filtrado por gênero; a seleção de gênero de cada tema também é aplicada pelo servidor ao sorteio da partida.
+2.644 cartas no total: 536 filmes, 286 séries, 283 atores e atrizes, 214 artistas internacionais, 158 de música brasileira, 61 de K-pop, 222 títulos de jogos e os demais temas originais. Os IDs das 864 cartas iniciais foram preservados. O catálogo pode ser pesquisado e filtrado por gênero; a seleção de gênero de cada tema também é aplicada pelo servidor ao sorteio da partida.
 
 O catálogo inicial está em `lib/deck.ts`; a ampliação estruturada, em `lib/catalog-expansion.ts`. Cada registro de título possui ano, gêneros, referência e pistas locais. Artistas possuem área de atuação/estilo e exemplos de obras. Para evitar mudar IDs existentes, acrescente novos registros **ao final do arquivo**, sem reordenar os anteriores. `lib/catalog-filters.ts` define os filtros válidos. Esta é uma seleção editorial, não uma base exaustiva; gêneros e obras são exemplos, e fotos/premiações complementares dependem de referências externas.
+
+### Drag & Realities
+
+São 411 perfis de participantes, com 600 participações registradas: RuPaul’s Drag Race (1–19, elenco anunciado da 19), All Stars (1–11), Drag Race Brasil (1–2), Global All Stars (1), Corrida das Blogueiras (1–8, 8ª em andamento) e campeãs das demais versões internacionais. O jogo inclui também 5 artistas drag do baralho anterior. Cada perfil é único, mesmo quando participou de mais de uma edição. 91 pessoas campeãs da franquia Drag Race (92 coroas) e 7 campeãs da Corrida. Os filtros por programa, coleção e campeãs funcionam nos três modos de jogo; a ficha registra temporadas, resultados e títulos sem atribuir vitória a edições pendentes. Artistas homônimas de cartas de outras categorias são distinguidas no título, e a carta de DaCota Monteiro manteve o ID e foi movida de Internet para Drag & Realities.
+
+Dados e mapa de fontes em `lib/drag-realities.ts`, recorte de 25/12/2026. As versões internacionais adicionais não são elencos completos: incluem vencedoras e participações cruzadas registradas. Fotos dependem de referências disponíveis e identificáveis, sem substituir imagens ausentes por fotos de homônimos.
